@@ -1,6 +1,7 @@
 {
  "name": "Turniermanager – DJK Neustadt Basketball",
  "short_name": "Turniere",
+ "id": "./?v=stabil",
  "lang": "de",
  "start_url": "./",
  "scope": "./",
